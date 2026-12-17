@@ -38,15 +38,24 @@ colour and their text renders transparent.
 
 ## Backgrounds
 
-Two of them. Switch with `Super + Ctrl + Space`.
+Three of them. Switch with `Super + Ctrl + Space`.
 
 | | |
 |---|---|
-| `0-hobbiton-trees.mp4` | **default** — a 7 s seamless loop: birches sway in a summer breeze, a wisp of smoke rises from the chimney. 2560×1440, no audio. |
-| `1-hobbiton-at-midday.jpg` | the still, for when nothing should move. |
+| `0-through-the-door.jpg` | **default** — the round door swings open onto the stone bridge (`intros/`, 4.5 s), then the stream keeps flowing under it (`loops/`, a 7 s seamless loop). 3440×1440, no audio. |
+| `1-hobbiton-trees.mp4` | a 7 s seamless loop: birches sway in a summer breeze, a wisp of smoke rises from the chimney. 2560×1440, no audio. |
+| `2-hobbiton-at-midday.jpg` | the still, for when nothing should move. |
 
-The video keeps playing behind transparent windows, and blur is redrawn every
-frame while it does. If that costs too much battery, pick the still.
+The door opens when you switch to the theme and at login. With intros off
+(`omarchy theme bg intro disable`) it is already open; on battery the stream
+holds still.
+
+owe 0.2.20 holds the still for about a second between the intro and the loop
+([omacom/owe#62](https://github.com/omacom/owe/issues/62)); the fix is
+[omacom/owe#72](https://github.com/omacom/owe/pull/72).
+
+The videos keep playing behind transparent windows, and blur is redrawn every
+frame while they do. If that costs too much battery, pick the still.
 
 ## Round corners
 
